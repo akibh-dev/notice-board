@@ -1,8 +1,118 @@
 {
   "schemaVersion": 1,
   "sourceId": "teletalk-alljobs",
-  "fetchedAt": "2026-10-29T10:59:33.353Z",
+  "fetchedAt": "2026-11-05T07:01:42.989Z",
   "notices": [
+    {
+      "title": "DC OFFICE JAMALPUR (DCJAMALPUR)",
+      "organization": "DC OFFICE JAMALPUR (DCJAMALPUR)",
+      "url": "https://dcjamalpur.teletalk.com.bd/dcjamalpur202610/",
+      "publishedAt": "2026-11-04",
+      "deadline": "2026-11-25",
+      "vacancies": 67,
+      "positions": 11,
+      "category": "job"
+    },
+    {
+      "title": "Directorate General of Medical Service (DGMS)",
+      "organization": "Directorate General of Medical Service (DGMS)",
+      "url": "http://dgms.teletalk.com.bd/",
+      "publishedAt": "2026-11-03",
+      "deadline": "2026-11-21",
+      "vacancies": 30,
+      "positions": 11,
+      "category": "job"
+    },
+    {
+      "title": "Comptroller and Auditor General of Bangladesh(CAG)",
+      "organization": "Comptroller and Auditor General of Bangladesh(CAG)",
+      "url": "https://cag.teletalk.com.bd/",
+      "publishedAt": "2026-11-03",
+      "deadline": "2026-11-25",
+      "vacancies": 347,
+      "positions": 4,
+      "category": "job"
+    },
+    {
+      "title": "DC OFFICE RAJBARI (DCRAJBARI)",
+      "organization": "DC OFFICE RAJBARI (DCRAJBARI)",
+      "url": "https://dcrajbari.teletalk.com.bd/",
+      "publishedAt": "2026-11-03",
+      "deadline": "2026-11-30",
+      "vacancies": 5,
+      "positions": 1,
+      "category": "job"
+    },
+    {
+      "title": "Dhaka South City Corporation (DSCC)",
+      "organization": "Dhaka South City Corporation (DSCC)",
+      "url": "https://dscc.teletalk.com.bd/dscc_2025_2026/",
+      "publishedAt": "2026-11-05",
+      "deadline": "2026-11-26",
+      "vacancies": 18,
+      "positions": 6,
+      "category": "job"
+    },
+    {
+      "title": "Coal Power Generation Company Bangladesh Limited (CPGCBL)",
+      "organization": "Coal Power Generation Company Bangladesh Limited (CPGCBL)",
+      "url": "http://cpgcbl.teletalk.com.bd/",
+      "publishedAt": "2026-11-03",
+      "deadline": "2026-11-23",
+      "vacancies": 22,
+      "positions": 7,
+      "category": "job"
+    },
+    {
+      "title": "DC Office Jhenaidah(dcjhenaidah)",
+      "organization": "DC Office Jhenaidah(dcjhenaidah)",
+      "url": "https://dcjhenaidah.teletalk.com.bd/",
+      "publishedAt": "2026-11-02",
+      "deadline": "2026-11-22",
+      "vacancies": 11,
+      "positions": 2,
+      "category": "job"
+    },
+    {
+      "title": "Ashuganj Power Station Company Ltd. (APSCL)",
+      "organization": "Ashuganj Power Station Company Ltd. (APSCL)",
+      "url": "https://apscl.teletalk.com.bd/apscl2026/",
+      "publishedAt": "2026-11-02",
+      "deadline": "2026-11-30",
+      "vacancies": 90,
+      "positions": 15,
+      "category": "job"
+    },
+    {
+      "title": "Bangladesh Armed Services Board(BASB)",
+      "organization": "Bangladesh Armed Services Board(BASB)",
+      "url": "https://basb.teletalk.com.bd/",
+      "publishedAt": "2026-11-01",
+      "deadline": "2026-11-21",
+      "vacancies": 2,
+      "positions": 1,
+      "category": "job"
+    },
+    {
+      "title": "Income Tax Intelligence and Investigation Unit(ITIIU)",
+      "organization": "Income Tax Intelligence and Investigation Unit(ITIIU)",
+      "url": "https://itiiu.teletalk.com.bd/",
+      "publishedAt": "2026-11-03",
+      "deadline": "2026-11-23",
+      "vacancies": 35,
+      "positions": 3,
+      "category": "job"
+    },
+    {
+      "title": "Taxes Zone-19, Dhaka(TAX19)",
+      "organization": "Taxes Zone-19, Dhaka(TAX19)",
+      "url": "https://tax19.teletalk.com.bd/tax19_2026/",
+      "publishedAt": "2026-11-01",
+      "deadline": "2026-11-21",
+      "vacancies": 60,
+      "positions": 7,
+      "category": "job"
+    },
     {
       "title": "Narail Distric (DCNARAIL)",
       "organization": "Narail Distric (DCNARAIL)",
@@ -124,26 +234,6 @@
       "category": "job"
     },
     {
-      "title": "Sherpur District (DCSHERPUR)",
-      "organization": "Sherpur District (DCSHERPUR)",
-      "url": "http://dcsherpur.teletalk.com.bd/",
-      "publishedAt": "2026-10-15",
-      "deadline": "2026-11-04",
-      "vacancies": 16,
-      "positions": 6,
-      "category": "job"
-    },
-    {
-      "title": "Withholding Tax Management Unit, Dhaka(WTMU)",
-      "organization": "Withholding Tax Management Unit, Dhaka(WTMU)",
-      "url": "https://wtmu.teletalk.com.bd/wtmu_2026/",
-      "publishedAt": "2026-10-15",
-      "deadline": "2026-11-04",
-      "vacancies": 13,
-      "positions": 4,
-      "category": "job"
-    },
-    {
       "title": "Housing & Building Research Institute(HBRI)",
       "organization": "Housing & Building Research Institute(HBRI)",
       "url": "http://hbri.teletalk.com.bd/",
@@ -161,16 +251,6 @@
       "deadline": "2026-11-05",
       "vacancies": 33,
       "positions": 5,
-      "category": "job"
-    },
-    {
-      "title": "Taxes Zone-21, Dhaka(TAX21)",
-      "organization": "Taxes Zone-21, Dhaka(TAX21)",
-      "url": "https://tax21.teletalk.com.bd/tax21_2026/",
-      "publishedAt": "2026-10-14",
-      "deadline": "2026-11-03",
-      "vacancies": 65,
-      "positions": 6,
       "category": "job"
     },
     {
@@ -204,16 +284,6 @@
       "category": "job"
     },
     {
-      "title": "Office of The Commissioner of Taxes Taxes Zone-3, Dhaka(TAX3)",
-      "organization": "Office of The Commissioner of Taxes Taxes Zone-3, Dhaka(TAX3)",
-      "url": "https://tax3.teletalk.com.bd/",
-      "publishedAt": "2026-10-12",
-      "deadline": "2026-11-01",
-      "vacancies": 47,
-      "positions": 7,
-      "category": "job"
-    },
-    {
       "title": "Bangladesh Police, CID",
       "organization": "Bangladesh Police, CID",
       "url": "http://cid.teletalk.com.bd/",
@@ -224,16 +294,6 @@
       "category": "job"
     },
     {
-      "title": "Taxes Zone-22, Dhaka(TAX22)",
-      "organization": "Taxes Zone-22, Dhaka(TAX22)",
-      "url": "https://tax22.teletalk.com.bd/tax22_2026/",
-      "publishedAt": "2026-10-11",
-      "deadline": "2026-10-31",
-      "vacancies": 69,
-      "positions": 7,
-      "category": "job"
-    },
-    {
       "title": "EASTERN LUBRICANTS BLENDERS LTD ( ELBL )",
       "organization": "EASTERN LUBRICANTS BLENDERS LTD ( ELBL )",
       "url": "http://elbl.teletalk.com.bd/",
@@ -241,36 +301,6 @@
       "deadline": "2026-11-06",
       "vacancies": 6,
       "positions": 6,
-      "category": "job"
-    },
-    {
-      "title": "Directorate of Sports",
-      "organization": "Directorate of Sports",
-      "url": "https://ds.teletalk.com.bd/",
-      "publishedAt": "2026-10-01",
-      "deadline": "2026-10-30",
-      "vacancies": 43,
-      "positions": 6,
-      "category": "job"
-    },
-    {
-      "title": "DC Office Kurigram (DCKURIGRAM)",
-      "organization": "DC Office Kurigram (DCKURIGRAM)",
-      "url": "http://dckurigram.teletalk.com.bd/",
-      "publishedAt": "2026-09-30",
-      "deadline": "2026-10-29",
-      "vacancies": 13,
-      "positions": 2,
-      "category": "job"
-    },
-    {
-      "title": "Civil Surgeon Office, Narsingdi(CSNARSINGDI)",
-      "organization": "Civil Surgeon Office, Narsingdi(CSNARSINGDI)",
-      "url": "http://csnarsingdi.teletalk.com.bd/",
-      "publishedAt": "2026-09-30",
-      "deadline": "2026-10-30",
-      "vacancies": 119,
-      "positions": 8,
       "category": "job"
     },
     {

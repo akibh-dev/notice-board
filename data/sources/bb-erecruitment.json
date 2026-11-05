@@ -1,8 +1,24 @@
 {
   "schemaVersion": 1,
   "sourceId": "bb-erecruitment",
-  "fetchedAt": "2026-10-29T10:59:32.455Z",
+  "fetchedAt": "2026-11-05T07:01:42.119Z",
   "notices": [
+    {
+      "title": "Circular regarding center and seat-plan of Preliminary Test for the post of Assistant Manager (General) of SPCBL (Job ID 303)",
+      "organization": "Bangladesh Bank",
+      "url": "https://erecruitment.bb.org.bd/career/20261103_bb_84_1793684660.pdf",
+      "publishedAt": "2026-11-03",
+      "deadline": "2026-11-06",
+      "category": "exam"
+    },
+    {
+      "title": "Circular regarding issuance of Offer Letter for the post of Assistant Director (Eng. Electrical) of Bangladesh Bank",
+      "organization": "Bangladesh Bank",
+      "url": "https://erecruitment.bb.org.bd/career/20261102_bb_83_1793613569.pdf",
+      "publishedAt": "2026-11-02",
+      "deadline": "2026-11-30",
+      "category": "job"
+    },
     {
       "title": "Primarily selected candidates (2nd and 3rd Phase) for 10 category posts of SPCBL (Circular No :45/2024). (Job Id -280, 282, 289, 294, 295, 296, 299 & 300)",
       "organization": "Bangladesh Bank",
@@ -72,38 +88,10 @@
       "category": "result"
     },
     {
-      "title": "Download Admit Card for the post of Officer (General) (Job ID-26102) of 07 Banks and 2 FIs",
-      "url": "https://erecruitment.bb.org.bd/career/20261026_bscs_346_1793006823.pdf",
-      "publishedAt": "2026-10-26",
-      "deadline": "2026-10-29",
-      "category": "admit-card"
-    },
-    {
-      "title": "Date extension of job circular for Ansar VDP Unnayan Bank.",
-      "url": "https://erecruitment.bb.org.bd/career/20261026_bscs_347_1793007303.pdf",
-      "publishedAt": "2026-10-26",
-      "deadline": "2026-11-02",
-      "category": "job"
-    },
-    {
-      "title": "Schedule of MCQ and Written Test, Exam Content with Mark Distribution for the Post of Assistant programmer/SO (Assistant programmer) (Job ID: 25106) (Grade-9) of 5 Banks and 2 financial institutions.",
-      "url": "https://erecruitment.bb.org.bd/career/20261019_bscs_341_1792385526.pdf",
-      "publishedAt": "2026-10-19",
-      "deadline": "2026-10-31",
-      "category": "exam"
-    },
-    {
       "title": "Download Admit Card for the post of Officer (Cash) (Job ID-26103) of 06 Banks.",
       "url": "https://erecruitment.bb.org.bd/career/20261019_bscs_343_1792392915.pdf",
       "publishedAt": "2026-10-19",
       "deadline": "2026-11-10",
-      "category": "admit-card"
-    },
-    {
-      "title": "Written Exam Schedule, Admit Card Download Notice, and Exam Content with Mark Distribution for Senior Officer (Audit) (Grade-9) (Job ID: 25118) of Agrani Bank PLC",
-      "url": "https://erecruitment.bb.org.bd/career/20261019_bscs_344_1792400064.pdf",
-      "publishedAt": "2026-10-19",
-      "deadline": "2026-10-31",
       "category": "admit-card"
     },
     {
@@ -119,13 +107,6 @@
       "publishedAt": "2026-10-08",
       "deadline": "2026-11-08",
       "category": "exam"
-    },
-    {
-      "title": "New job circular of Ansar VDP Unnayan Bank.",
-      "url": "https://erecruitment.bb.org.bd/career/20261005_bscs_321_1791188486.pdf",
-      "publishedAt": "2026-10-05",
-      "deadline": "2026-11-02",
-      "category": "job"
     },
     {
       "title": "List of primarily selected candidates for the post of Senior Officer (G) (Grade-9, Job ID: 25101) of 09 Banks and 02 FIs.",
