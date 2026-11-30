@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "sourceId": "bb-erecruitment",
-  "fetchedAt": "2026-11-11T13:01:13.189Z",
+  "fetchedAt": "2026-11-30T14:10:56.294Z",
   "notices": [
     {
-      "title": "Circular regarding Preliminary Test Result and Schedule of Written Exam for the post of \"Assistant Manager (G)\" of SPCBL (Job ID: 303)",
+      "title": "Circular for the post of Assistant Director of Bangladesh Bank.",
       "organization": "Bangladesh Bank",
-      "url": "https://erecruitment.bb.org.bd/career/20261111_bb_87_1794395117.pdf",
-      "publishedAt": "2026-11-11",
-      "deadline": "2026-11-20",
-      "category": "result"
+      "url": "https://erecruitment.bb.org.bd/career/20261126_bb_90_1795696310.pdf",
+      "publishedAt": "2026-11-26",
+      "deadline": "2026-12-30",
+      "category": "job"
     },
     {
-      "title": "Circular regarding center and seat-plan of Preliminary Test for the post of Officer (General) of SPCBL (Job ID 307)",
+      "title": "Circular regarding Preliminary Test schedule for the post of Assistant Director (ICT) of Bangladesh Bank.",
       "organization": "Bangladesh Bank",
-      "url": "https://erecruitment.bb.org.bd/career/20261110_bb_86_1794286537.pdf",
-      "publishedAt": "2026-11-10",
-      "deadline": "2026-11-13",
+      "url": "https://erecruitment.bb.org.bd/career/20261126_bb_91_1795697470.pdf",
+      "publishedAt": "2026-11-26",
+      "deadline": "2026-12-11",
       "category": "exam"
     },
     {
@@ -25,14 +25,6 @@
       "url": "https://erecruitment.bb.org.bd/career/20261109_bb_419_1794210128.pdf",
       "publishedAt": "2026-11-09",
       "deadline": "2026-12-09",
-      "category": "result"
-    },
-    {
-      "title": "Circular regarding Written Result and Schedule of Viva Voce for the post of \"Assistant Director\" of Bangladesh Bank (Job ID: 302)",
-      "organization": "Bangladesh Bank",
-      "url": "https://erecruitment.bb.org.bd/career/20261109_bb_85_1794223946.pdf",
-      "publishedAt": "2026-11-09",
-      "deadline": "2026-11-28",
       "category": "result"
     },
     {
@@ -52,47 +44,53 @@
       "category": "result"
     },
     {
-      "title": "Circular regarding schedule of Preliminary Test for the post of 'Officer (General)' of SPCBL (Job ID:307)",
-      "organization": "Bangladesh Bank",
-      "url": "https://erecruitment.bb.org.bd/career/20261017_bb_81_1792222495.pdf",
-      "publishedAt": "2026-10-17",
-      "deadline": "2026-11-13",
-      "category": "exam"
-    },
-    {
-      "title": "Schedule of the MCQ test and Exam Center list for the Post of Senior Officer (General) (Job ID: 26101) (Grade-9) of 09 Banks & 2 FIs..",
-      "url": "https://erecruitment.bb.org.bd/career/20261108_bscs_357_1794134950.pdf",
-      "publishedAt": "2026-11-08",
-      "deadline": "2026-11-13",
-      "category": "exam"
-    },
-    {
-      "title": "Schedule of Written Test and Exam Content with Mark Distribution for the Post of Officer (Law) (Job ID: 25117) (Grade-10) of Basic Bank PLC.",
-      "url": "https://erecruitment.bb.org.bd/career/20261105_bscs_356_1793861927.pdf",
-      "publishedAt": "2026-11-05",
-      "deadline": "2026-11-14",
-      "category": "exam"
-    },
-    {
-      "title": "Schedule of MCQ Test and Exam Content with Mark Distribution for the Post of Senior Officer (General) (Grade-9) (Job ID: 26101) of 09 Banks & 2 FIs",
-      "url": "https://erecruitment.bb.org.bd/career/20261027_bscs_348_1793084047.pdf",
-      "publishedAt": "2026-10-27",
-      "deadline": "2026-11-13",
-      "category": "exam"
-    },
-    {
-      "title": "Written Result and Schedule of Viva Voce for the post of Officer (Cash) (Job ID-25103) of 07 Banks",
-      "url": "https://erecruitment.bb.org.bd/career/20261027_bscs_350_1793099853.pdf",
-      "publishedAt": "2026-10-27",
-      "deadline": "2026-11-21",
+      "title": "List of primarily selected candidates (2nd phase) for the post of Senior Officer (Financial Analyst) (Grade-09, Job ID: 10218) of Janata Bank PLC.",
+      "url": "https://erecruitment.bb.org.bd/career/20261130_bscs_1_1796032700.pdf",
+      "publishedAt": "2026-11-30",
+      "deadline": "2026-12-30",
       "category": "result"
     },
     {
-      "title": "List of primarily selected candidates for the post of Senior Officer (G) (Grade-9, Job ID: 25101) of 09 Banks and 02 FIs.",
-      "url": "https://erecruitment.bb.org.bd/career/20260929_bscs_1_1790684549.pdf",
-      "publishedAt": "2026-09-29",
-      "deadline": "2026-11-29",
+      "title": "List of primarily selected candidates (2nd phase) for the post of Officer (G) (Grade-10, Job ID: 10221) of 08 Banks/FIs.",
+      "url": "https://erecruitment.bb.org.bd/career/20261125_bscs_1_1795595703.pdf",
+      "publishedAt": "2026-11-25",
+      "deadline": "2026-12-25",
       "category": "result"
+    },
+    {
+      "title": "List of primarily selected candidate for the post of Maintenance Engineer (Grade-6) (Job ID: 25111) of Ansar VDP Unnayan Bank.",
+      "url": "https://erecruitment.bb.org.bd/career/20261119_bscs_364_1795071944.pdf",
+      "publishedAt": "2026-11-19",
+      "deadline": "2026-12-31",
+      "category": "result"
+    },
+    {
+      "title": "List of primarily selected candidate for the post of Principal Officer (Doctor) (Grade-6) (Job ID: 25121) of Janata Bank PLC.",
+      "url": "https://erecruitment.bb.org.bd/career/20261115_bscs_1_1794725947.pdf",
+      "publishedAt": "2026-11-15",
+      "deadline": "2026-12-15",
+      "category": "result"
+    },
+    {
+      "title": "List of primarily selected candidates for 03 different ICT Related Posts (Job ID-25122, 25124 & 25125) of BASIC Bank PLC",
+      "url": "https://erecruitment.bb.org.bd/career/20261115_bscs_362_1794727108.pdf",
+      "publishedAt": "2026-11-15",
+      "deadline": "2026-12-17",
+      "category": "result"
+    },
+    {
+      "title": "Schedule of Viva Voce for the Post of Financial Analyst (5th Grade, Job ID: 25120) of Probashi Kllyan Bank.",
+      "url": "https://erecruitment.bb.org.bd/career/20261112_bscs_1_1794466672.pdf",
+      "publishedAt": "2026-11-12",
+      "deadline": "2026-11-30",
+      "category": "exam"
+    },
+    {
+      "title": "Schedule of Viva Voce for the Post of Chief Maintenance Engineer (3rd Grade, Job ID: 25110) of Probashi Kllyan Bank.",
+      "url": "https://erecruitment.bb.org.bd/career/20261112_bscs_1_1794467073.pdf",
+      "publishedAt": "2026-11-12",
+      "deadline": "2026-11-30",
+      "category": "exam"
     }
   ]
 }
