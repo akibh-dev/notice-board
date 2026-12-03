@@ -1,8 +1,88 @@
 {
   "schemaVersion": 1,
   "sourceId": "teletalk-alljobs",
-  "fetchedAt": "2026-11-30T14:10:56.873Z",
+  "fetchedAt": "2026-12-03T14:08:25.852Z",
   "notices": [
+    {
+      "title": "Feni Distric (DCFENI)",
+      "organization": "Feni Distric (DCFENI)",
+      "url": "http://dcfeni.teletalk.com.bd/dcfeni202608/",
+      "publishedAt": "2026-12-08",
+      "deadline": "2027-01-17",
+      "vacancies": 22,
+      "positions": 7,
+      "category": "job"
+    },
+    {
+      "title": "Customs, Excise & VAT Commissionerate, Sylhet(SYLVAT)",
+      "organization": "Customs, Excise & VAT Commissionerate, Sylhet(SYLVAT)",
+      "url": "https://sylvat.teletalk.com.bd/",
+      "publishedAt": "2026-12-06",
+      "deadline": "2026-12-28",
+      "vacancies": 2,
+      "positions": 2,
+      "category": "job"
+    },
+    {
+      "title": "Prime Minister's Office(NDR)",
+      "organization": "Prime Minister's Office(NDR)",
+      "url": "https://ndr.teletalk.com.bd/",
+      "publishedAt": "2026-12-03",
+      "deadline": "2026-12-23",
+      "vacancies": 746,
+      "positions": 17,
+      "category": "job"
+    },
+    {
+      "title": "DC Office Jashore(DCJASHORE)",
+      "organization": "DC Office Jashore(DCJASHORE)",
+      "url": "https://dcjashore.teletalk.com.bd/",
+      "publishedAt": "2026-11-17",
+      "deadline": "2026-12-17",
+      "vacancies": 66,
+      "positions": 7,
+      "category": "job"
+    },
+    {
+      "title": "Taxes Zone-23, Dhaka(TAX23)",
+      "organization": "Taxes Zone-23, Dhaka(TAX23)",
+      "url": "https://tax23.teletalk.com.bd/tax23_2026/",
+      "publishedAt": "2026-12-02",
+      "deadline": "2026-12-23",
+      "vacancies": 63,
+      "positions": 7,
+      "category": "job"
+    },
+    {
+      "title": "Taxes Zone Sylhet(SYLTAX)",
+      "organization": "Taxes Zone Sylhet(SYLTAX)",
+      "url": "http://syltax.teletalk.com.bd/",
+      "publishedAt": "2026-12-02",
+      "deadline": "2026-12-22",
+      "vacancies": 36,
+      "positions": 6,
+      "category": "job"
+    },
+    {
+      "title": "DC Office Chattogram(DCCTG)",
+      "organization": "DC Office Chattogram(DCCTG)",
+      "url": "http://dcctg.teletalk.com.bd/",
+      "publishedAt": "2026-12-01",
+      "deadline": "2026-12-15",
+      "vacancies": 74,
+      "positions": 8,
+      "category": "job"
+    },
+    {
+      "title": "Rural Development Academy, Bogura(RDA)",
+      "organization": "Rural Development Academy, Bogura(RDA)",
+      "url": "https://rda.teletalk.com.bd/",
+      "publishedAt": "2026-12-01",
+      "deadline": "2026-12-20",
+      "vacancies": 16,
+      "positions": 13,
+      "category": "job"
+    },
     {
       "title": "[Directorate of Inspection (Taxes), Dhaka)(DGI)",
       "organization": "[Directorate of Inspection (Taxes), Dhaka)(DGI)",
@@ -157,10 +237,10 @@
       "title": "Dhaka South City Corporation (DSCC)",
       "organization": "Dhaka South City Corporation (DSCC)",
       "url": "https://dscc.teletalk.com.bd/dscc_2024_2026/",
-      "publishedAt": "2026-11-11",
-      "deadline": "2026-12-02",
-      "vacancies": 28,
-      "positions": 10,
+      "publishedAt": "2026-11-24",
+      "deadline": "2026-12-15",
+      "vacancies": 6,
+      "positions": 1,
       "category": "job"
     },
     {
@@ -221,16 +301,6 @@
       "deadline": "2026-12-17",
       "vacancies": 4,
       "positions": 1,
-      "category": "job"
-    },
-    {
-      "title": "DC Office Jashore(DCJASHORE)",
-      "organization": "DC Office Jashore(DCJASHORE)",
-      "url": "https://dcjashore.teletalk.com.bd/",
-      "publishedAt": "2026-11-17",
-      "deadline": "2026-12-17",
-      "vacancies": 23,
-      "positions": 5,
       "category": "job"
     },
     {
@@ -314,36 +384,6 @@
       "category": "job"
     },
     {
-      "title": "DC Office khagrachhari ( DCKC )",
-      "organization": "DC Office khagrachhari ( DCKC )",
-      "url": "http://dckc.teletalk.com.bd/dckc_2024_2026/",
-      "publishedAt": "2026-11-12",
-      "deadline": "2026-12-02",
-      "vacancies": 16,
-      "positions": 5,
-      "category": "job"
-    },
-    {
-      "title": "Ministry of Defence (MOD)",
-      "organization": "Ministry of Defence (MOD)",
-      "url": "https://mod.teletalk.com.bd/mod_2026/",
-      "publishedAt": "2026-11-12",
-      "deadline": "2026-12-03",
-      "vacancies": 10,
-      "positions": 3,
-      "category": "job"
-    },
-    {
-      "title": "Bangladesh Parliament Secretariat(BPS)",
-      "organization": "Bangladesh Parliament Secretariat(BPS)",
-      "url": "https://bps.teletalk.com.bd/",
-      "publishedAt": "2026-11-11",
-      "deadline": "2026-12-02",
-      "vacancies": 155,
-      "positions": 28,
-      "category": "job"
-    },
-    {
       "title": "Office of the Director General, Bangladesh Post Office (DGBPO)",
       "organization": "Office of the Director General, Bangladesh Post Office (DGBPO)",
       "url": "http://dgbpo.teletalk.com.bd/",
@@ -361,16 +401,6 @@
       "deadline": "2026-12-09",
       "vacancies": 14,
       "positions": 4,
-      "category": "job"
-    },
-    {
-      "title": "Agriculture Information Service( AIS)",
-      "organization": "Agriculture Information Service( AIS)",
-      "url": "https://ais.teletalk.com.bd/",
-      "publishedAt": "2026-11-10",
-      "deadline": "2026-12-03",
-      "vacancies": 15,
-      "positions": 6,
       "category": "job"
     },
     {
@@ -401,16 +431,6 @@
       "deadline": "2026-12-04",
       "vacancies": 39,
       "positions": 8,
-      "category": "job"
-    },
-    {
-      "title": "Bangladesh Hi-Tech Park Authorit(BHTPA)",
-      "organization": "Bangladesh Hi-Tech Park Authorit(BHTPA)",
-      "url": "https://bhtpa.teletalk.com.bd/bhtpa2026V1/index.php",
-      "publishedAt": "2026-11-05",
-      "deadline": "2026-12-02",
-      "vacancies": 33,
-      "positions": 3,
       "category": "job"
     },
     {

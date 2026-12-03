@@ -1,8 +1,40 @@
 {
   "schemaVersion": 1,
   "sourceId": "bb-erecruitment",
-  "fetchedAt": "2026-11-30T14:10:56.294Z",
+  "fetchedAt": "2026-12-03T14:08:24.844Z",
   "notices": [
+    {
+      "title": "Content-wise marks distribution for Preliminary and Written Test of Assistant Director (ICT), Bangladesh Bank.",
+      "organization": "Bangladesh Bank",
+      "url": "https://erecruitment.bb.org.bd/career/20261203_bb_95_1796294124.pdf",
+      "publishedAt": "2026-12-03",
+      "deadline": "2027-01-03",
+      "category": "exam"
+    },
+    {
+      "title": "Change in schedule of Preliminary test for the post of Assistant Director(ICT) of Bangladesh Bank. (Job ID- 328)",
+      "organization": "Bangladesh Bank",
+      "url": "https://erecruitment.bb.org.bd/career/20261202_bb_92_1796196797.pdf",
+      "publishedAt": "2026-12-02",
+      "deadline": "2026-12-11",
+      "category": "exam"
+    },
+    {
+      "title": "Circular regarding Written Result and Schedule of Viva Voce for the post of Assistant Director (Eng. Civil) of Bangladesh Bank (Job ID:268)",
+      "organization": "Bangladesh Bank",
+      "url": "https://erecruitment.bb.org.bd/career/20261202_bb_93_1796208392.pdf",
+      "publishedAt": "2026-12-02",
+      "deadline": "2026-12-14",
+      "category": "result"
+    },
+    {
+      "title": "Circular regarding issuance of offer letter for the post of Assistant Director (Eng-Mechanical) in Bangladesh Bank. (Job Id- 270)",
+      "organization": "Bangladesh Bank",
+      "url": "https://erecruitment.bb.org.bd/career/20261202_bb_94_1796213332.pdf",
+      "publishedAt": "2026-12-02",
+      "deadline": "2026-12-24",
+      "category": "job"
+    },
     {
       "title": "Circular for the post of Assistant Director of Bangladesh Bank.",
       "organization": "Bangladesh Bank",
@@ -28,20 +60,32 @@
       "category": "result"
     },
     {
-      "title": "Circular regarding issuance of Offer Letter for the post of Assistant Director (Eng. Electrical) of Bangladesh Bank",
-      "organization": "Bangladesh Bank",
-      "url": "https://erecruitment.bb.org.bd/career/20261102_bb_83_1793613569.pdf",
-      "publishedAt": "2026-11-02",
-      "deadline": "2026-11-30",
-      "category": "job"
+      "title": "List of primarily selected candidates for the post of Officer (G) (Grade-10, Job ID: 25102) of combined 11Bank/FI.",
+      "url": "https://erecruitment.bb.org.bd/career/20261203_bscs_378_1796290916.pdf",
+      "publishedAt": "2026-12-03",
+      "deadline": "2027-01-03",
+      "category": "result"
     },
     {
-      "title": "Primarily selected candidates (2nd and 3rd Phase) for 10 category posts of SPCBL (Circular No :45/2024). (Job Id -280, 282, 289, 294, 295, 296, 299 & 300)",
-      "organization": "Bangladesh Bank",
-      "url": "https://erecruitment.bb.org.bd/career/20261029_bb_372_1793248807.pdf",
-      "publishedAt": "2026-10-25",
-      "deadline": "2026-11-30",
+      "title": "List of primarily selected candidate for the post of Security Officer (Grade-10, Job ID: 25119) of Investment Corporation of Bangladesh.",
+      "url": "https://erecruitment.bb.org.bd/career/20261203_bscs_1_1796295448.pdf",
+      "publishedAt": "2026-12-03",
+      "deadline": "2027-01-03",
       "category": "result"
+    },
+    {
+      "title": "Schedule of Viva Voce for the Post of Assistant Engineer (Civil)/Senior Officer (Civil) of 03 Banks..",
+      "url": "https://erecruitment.bb.org.bd/career/20261201_bscs_376_1796107249.pdf",
+      "publishedAt": "2026-12-01",
+      "deadline": "2026-12-13",
+      "category": "exam"
+    },
+    {
+      "title": "Schedule of Viva Voce for the Post of Sub-Assistant Engineer (Electrical) of Sonali Bank PLC",
+      "url": "https://erecruitment.bb.org.bd/career/20261201_bscs_377_1796107506.pdf",
+      "publishedAt": "2026-12-01",
+      "deadline": "2026-12-13",
+      "category": "exam"
     },
     {
       "title": "List of primarily selected candidates (2nd phase) for the post of Senior Officer (Financial Analyst) (Grade-09, Job ID: 10218) of Janata Bank PLC.",
@@ -77,20 +121,6 @@
       "publishedAt": "2026-11-15",
       "deadline": "2026-12-17",
       "category": "result"
-    },
-    {
-      "title": "Schedule of Viva Voce for the Post of Financial Analyst (5th Grade, Job ID: 25120) of Probashi Kllyan Bank.",
-      "url": "https://erecruitment.bb.org.bd/career/20261112_bscs_1_1794466672.pdf",
-      "publishedAt": "2026-11-12",
-      "deadline": "2026-11-30",
-      "category": "exam"
-    },
-    {
-      "title": "Schedule of Viva Voce for the Post of Chief Maintenance Engineer (3rd Grade, Job ID: 25110) of Probashi Kllyan Bank.",
-      "url": "https://erecruitment.bb.org.bd/career/20261112_bscs_1_1794467073.pdf",
-      "publishedAt": "2026-11-12",
-      "deadline": "2026-11-30",
-      "category": "exam"
     }
   ]
 }
