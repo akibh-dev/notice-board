@@ -40,39 +40,43 @@ const field = 'rounded-sm border border-line bg-canvas px-3 py-2 font-mono text-
     ))}
 
     <form id="filters" class="mt-5 grid gap-3" role="search" onsubmit="return false">
-      <div class="relative">
-        <svg aria-hidden="true" viewBox="0 0 16 16" class="pointer-events-none absolute top-1/2 left-3 size-3.5 -translate-y-1/2 text-muted" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7" cy="7" r="4.75" /><path d="m10.5 10.5 3.5 3.5" stroke-linecap="round" /></svg>
-        <input id="q" name="q" type="search" placeholder="Search notices, organizations or posts (e.g. programmer)" aria-label="Search notices" autocomplete="off" class={`${field} w-full py-2.5 pl-9 text-sm`} />
-      </div>
-      {fields.length > 1 && (
-        <fieldset class="flex flex-wrap gap-1.5">
-          <legend class="sr-only">Field</legend>
-          {[['', 'All fields', notices.length] as const, ...fields].map(([value, label, count]) => (
-            <label class="pill">
-              <input type="radio" name="field" value={value} checked={value === ''} class="sr-only" />
-              <span>{label} <span class="n">{count}</span></span>
-            </label>
-          ))}
-        </fieldset>
-      )}
-      <div class="flex flex-wrap items-center gap-2">
+      <div class="flex flex-wrap gap-2">
+        <div class="relative w-full sm:w-auto sm:min-w-64 sm:flex-1">
+          <svg aria-hidden="true" viewBox="0 0 16 16" class="pointer-events-none absolute top-1/2 left-3 size-3.5 -translate-y-1/2 text-muted" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7" cy="7" r="4.75" /><path d="m10.5 10.5 3.5 3.5" stroke-linecap="round" /></svg>
+          <input id="q" name="q" type="search" placeholder="Search notices, organizations or posts (e.g. programmer)" aria-label="Search notices" autocomplete="off" class={`${field} h-10 w-full pl-9`} />
+        </div>
         {sourceIds.length > 1 && (
-          <select id="source" name="source" aria-label="Source" class={field}>
+          <select id="source" name="source" aria-label="Source" class={`${field} h-10 min-w-0 flex-1 sm:flex-none`}>
             <option value="">All sources</option>
             {sourceIds.map((id) => <option value={id}>{sourceMeta(id)?.name ?? id}</option>)}
           </select>
         )}
         {categories.length > 1 && (
-          <select id="category" name="category" aria-label="Type" class={field}>
+          <select id="category" name="category" aria-label="Type" class={`${field} h-10 min-w-0 flex-1 sm:flex-none`}>
             <option value="">All types</option>
             {categories.map((c) => <option value={c}>{categoryLabels[c]}</option>)}
           </select>
         )}
-        <label class="pill">
-          <input id="open" type="checkbox" class="sr-only" />
-          <span>Hide closed</span>
-        </label>
-        <button type="button" id="clear" class="ml-auto font-mono text-2xs text-accent uppercase tracking-wider underline-offset-4 hover:underline" hidden>Clear filters</button>
+      </div>
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+        {fields.length > 1 && (
+          <fieldset class="flex flex-wrap gap-1.5">
+            <legend class="sr-only">Field</legend>
+            {[['', 'All fields', notices.length] as const, ...fields].map(([value, label, count]) => (
+              <label class="pill">
+                <input type="radio" name="field" value={value} checked={value === ''} class="sr-only" />
+                <span>{label} <span class="n">{count}</span></span>
+              </label>
+            ))}
+          </fieldset>
+        )}
+        <div class="ml-auto flex items-center gap-3">
+          <label class="pill">
+            <input id="open" type="checkbox" class="sr-only" />
+            <span>Hide closed</span>
+          </label>
+          <button type="button" id="clear" class="font-mono text-2xs text-accent uppercase tracking-wider underline-offset-4 hover:underline" hidden>Clear filters</button>
+        </div>
       </div>
     </form>
   </section>
@@ -207,9 +211,9 @@ const field = 'rounded-sm border border-line bg-canvas px-3 py-2 font-mono text-
     }),
   );
   form.addEventListener('input', render);
+  // form.reset() restores every control's HTML default (setting a radio group's value to '' doesn't)
   const reset = () => {
-    for (const el of Object.values(filters)) el.value = '';
-    openOnly.checked = false;
+    form.reset();
     render();
   };
   $('reset')!.addEventListener('click', reset);
