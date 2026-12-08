@@ -30,6 +30,7 @@ interface TeletalkJob {
   org_name?: string;
   application_site_url?: string;
   published_date?: string; // ISO datetime
+  created_at?: string; // ISO datetime
   deadline_date?: string; // ISO datetime
   vacancy?: string | number;
 }
@@ -70,14 +71,19 @@ function groupByOrganization(jobs: TeletalkJob[]): Omit<Notice, 'id' | 'sourceId
   }
   const earliest = (list: TeletalkJob[], k: 'published_date' | 'deadline_date') =>
     list.map((j) => j[k]).filter(Boolean).sort()[0]?.slice(0, 10);
+  // Upstream has typo'd published dates (e.g. 2001 for a 2026 notice); one can't precede the row's creation.
+  const published = (list: TeletalkJob[]) =>
+    earliest(list.filter((j) => !j.created_at || (j.published_date ?? '') >= j.created_at.slice(0, 10)), 'published_date') ??
+    earliest(list, 'published_date');
   return [...byOrg.values()].map((list) => ({
     title: list[0].org_name ?? 'Unknown organisation',
     organization: list[0].org_name,
     url: list[0].application_site_url ?? 'https://alljobs.teletalk.com.bd/jobs/government',
-    publishedAt: earliest(list, 'published_date'),
+    publishedAt: published(list),
     deadline: earliest(list, 'deadline_date'),
     vacancies: list.reduce((n, j) => n + (Number(j.vacancy) || 0), 0) || undefined,
     positions: list.length,
+    jobTitles: [...new Set(list.map((j) => j.job_title.trim()).filter(Boolean))],
     category: 'job' as const,
   }));
 }

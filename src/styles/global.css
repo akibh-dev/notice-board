@@ -449,6 +449,29 @@
   .board .col-date, .board .col-source { white-space: nowrap; font-family: var(--font-mono); font-size: 0.75rem; color: var(--ui-text-subtle); }
   .board .col-link { white-space: nowrap; text-align: right; }
 
+  /* filter pills: a visually-hidden radio/checkbox followed by its face */
+  .pill > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    cursor: pointer;
+    padding: 0.3rem 0.7rem;
+    border: 1px solid var(--ui-border);
+    border-radius: 2px;
+    background: var(--ui-surface-strong);
+    font-family: var(--font-mono);
+    font-size: var(--text-2xs);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ui-text-subtle);
+    transition: border-color 0.15s, background-color 0.15s, color 0.15s, box-shadow 0.15s;
+  }
+  .pill > span:hover { border-color: color-mix(in oklch, var(--ui-accent), transparent 25%); color: var(--ui-text); }
+  .pill > input:checked + span { border-color: var(--ui-accent); background: var(--ui-accent-subtle); color: var(--ui-accent); }
+  .pill > input:focus-visible + span { box-shadow: 0 0 0 3px color-mix(in oklch, var(--ui-accent), transparent 75%); }
+  .pill .n { color: var(--ui-text-muted); }
+  .pill > input:checked + span .n { color: inherit; }
+
   .chip {
     display: inline-block;
     margin-left: 0.4rem;

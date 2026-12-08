@@ -9,10 +9,16 @@
  * hours ago, so a build-time number would be stale.
  */
 import Layout from '../layouts/Layout.astro';
-import { categoryLabels, dataset, formatDate, sourceMeta } from '../lib/data';
+import { categoryLabels, dataset, fieldLabels, formatDate, noticeFields, sourceMeta } from '../lib/data';
+import type { Field } from '../lib/types';
 
 const notices = dataset.notices;
 const categories = [...new Set(notices.map((n) => n.category))];
+const fieldsOf = new Map(notices.map((n) => [n.id, noticeFields(n)]));
+// [value, label, count] for each field that has notices, in fieldLabels order
+const fields = (Object.keys(fieldLabels) as Field[])
+  .map((f) => [f, fieldLabels[f], notices.filter((n) => fieldsOf.get(n.id)!.includes(f)).length] as const)
+  .filter(([, , count]) => count > 0);
 const sourceIds = [...new Set(notices.map((n) => n.sourceId))];
 const problems = dataset.sources.filter((s) => !s.ok);
 const updated = new Date(dataset.generatedAt).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Dhaka' });
@@ -33,23 +39,45 @@ const field = 'rounded-sm border border-line bg-canvas px-3 py-2 font-mono text-
       </p>
     ))}
 
-    <form id="filters" class="mt-5 flex flex-wrap items-center gap-2" role="search" onsubmit="return false">
-      <input id="q" type="search" placeholder="Search title or organization" aria-label="Search notices" class={`${field} min-w-56 flex-1`} />
-      {sourceIds.length > 1 && (
-        <select id="source" aria-label="Source" class={field}>
-          <option value="">All sources</option>
-          {sourceIds.map((id) => <option value={id}>{sourceMeta(id)?.name ?? id}</option>)}
-        </select>
-      )}
-      {categories.length > 1 && (
-        <select id="category" aria-label="Type" class={field}>
-          <option value="">All types</option>
-          {categories.map((c) => <option value={c}>{categoryLabels[c]}</option>)}
-        </select>
-      )}
-      <label class="flex items-center gap-2 font-mono text-xs text-subtle">
-        <input id="open" type="checkbox" class="accent-(--ui-accent)" /> Hide closed
-      </label>
+    <form id="filters" class="mt-5 grid gap-3" role="search" onsubmit="return false">
+      <div class="flex flex-wrap gap-2">
+        <div class="relative w-full sm:w-auto sm:min-w-64 sm:flex-1">
+          <svg aria-hidden="true" viewBox="0 0 16 16" class="pointer-events-none absolute top-1/2 left-3 size-3.5 -translate-y-1/2 text-muted" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7" cy="7" r="4.75" /><path d="m10.5 10.5 3.5 3.5" stroke-linecap="round" /></svg>
+          <input id="q" name="q" type="search" placeholder="Search notices, organizations or posts (e.g. programmer)" aria-label="Search notices" autocomplete="off" class={`${field} h-10 w-full pl-9`} />
+        </div>
+        {sourceIds.length > 1 && (
+          <select id="source" name="source" aria-label="Source" class={`${field} h-10 min-w-0 flex-1 sm:flex-none`}>
+            <option value="">All sources</option>
+            {sourceIds.map((id) => <option value={id}>{sourceMeta(id)?.name ?? id}</option>)}
+          </select>
+        )}
+        {categories.length > 1 && (
+          <select id="category" name="category" aria-label="Type" class={`${field} h-10 min-w-0 flex-1 sm:flex-none`}>
+            <option value="">All types</option>
+            {categories.map((c) => <option value={c}>{categoryLabels[c]}</option>)}
+          </select>
+        )}
+      </div>
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+        {fields.length > 1 && (
+          <fieldset class="flex flex-wrap gap-1.5">
+            <legend class="sr-only">Field</legend>
+            {[['', 'All fields', notices.length] as const, ...fields].map(([value, label, count]) => (
+              <label class="pill">
+                <input type="radio" name="field" value={value} checked={value === ''} class="sr-only" />
+                <span>{label} <span class="n">{count}</span></span>
+              </label>
+            ))}
+          </fieldset>
+        )}
+        <div class="ml-auto flex items-center gap-3">
+          <label class="pill">
+            <input id="open" type="checkbox" class="sr-only" />
+            <span>Hide closed</span>
+          </label>
+          <button type="button" id="clear" class="font-mono text-2xs text-accent uppercase tracking-wider underline-offset-4 hover:underline" hidden>Clear filters</button>
+        </div>
+      </div>
     </form>
   </section>
 
@@ -66,7 +94,8 @@ const field = 'rounded-sm border border-line bg-canvas px-3 py-2 font-mono text-
       <tbody>
         {notices.map((n) => (
           <tr
-            data-text={`${n.title} ${n.organization ?? ''} ${n.vacancies ?? ''}`.toLowerCase()}
+            data-text={`${n.title} ${n.organization ?? ''} ${n.jobTitles?.join(' ') ?? ''} ${n.vacancies ?? ''}`.toLowerCase()}
+            data-fields={fieldsOf.get(n.id)!.join(' ')}
             data-source={n.sourceId}
             data-category={n.category}
             data-title={n.title.toLowerCase()}
@@ -76,7 +105,7 @@ const field = 'rounded-sm border border-line bg-canvas px-3 py-2 font-mono text-
             <td class="col-title">
               <span class="t">{n.title}</span>
               <span class="org">
-                {[n.positions !== undefined ? `${n.positions} job${n.positions === 1 ? '' : 's'}` : null, n.vacancies !== undefined ? `${n.vacancies.toLocaleString('en')} post${n.vacancies === 1 ? '' : 's'}` : null, n.category !== 'job' ? categoryLabels[n.category] : null].filter(Boolean).join(' · ')}
+                {[n.positions !== undefined ? `${n.positions} job${n.positions === 1 ? '' : 's'}` : null, n.vacancies !== undefined ? `${n.vacancies.toLocaleString('en')} post${n.vacancies === 1 ? '' : 's'}` : null, n.category !== 'job' ? categoryLabels[n.category] : null, ...fieldsOf.get(n.id)!.filter((f) => f !== 'others').map((f) => fieldLabels[f])].filter(Boolean).join(' · ')}
               </span>
             </td>
             <td class="col-date" data-label="Posted">{n.publishedAt ? formatDate(n.publishedAt) : '—'}</td>
@@ -107,6 +136,8 @@ const field = 'rounded-sm border border-line bg-canvas px-3 py-2 font-mono text-
   const source = $<HTMLSelectElement>('source');
   const category = $<HTMLSelectElement>('category');
   const openOnly = $<HTMLInputElement>('open')!;
+  const form = $<HTMLFormElement>('filters')!;
+  const field = form.elements.namedItem('field') as RadioNodeList | null;
   const body = document.querySelector<HTMLTableSectionElement>('#board tbody')!;
   const rows = [...body.rows];
   const heads = [...document.querySelectorAll<HTMLTableCellElement>('th[aria-sort]')];
@@ -125,7 +156,7 @@ const field = 'rounded-sm border border-line bg-canvas px-3 py-2 font-mono text-
   let sortKey = 'published';
   let dir: 'ascending' | 'descending' = 'descending';
 
-  const filters = { q, ...(source && { source }), ...(category && { category }) } as Record<string, HTMLInputElement | HTMLSelectElement>;
+  const filters = { q, ...(source && { source }), ...(category && { category }), ...(field && { field }) } as Record<string, { value: string }>;
 
   function render() {
     const needle = q.value.trim().toLowerCase();
@@ -135,6 +166,7 @@ const field = 'rounded-sm border border-line bg-canvas px-3 py-2 font-mono text-
         (needle && !tr.dataset.text!.includes(needle)) ||
         (source?.value && tr.dataset.source !== source.value) ||
         (category?.value && tr.dataset.category !== category.value) ||
+        (field?.value && !tr.dataset.fields!.split(' ').includes(field.value)) ||
         (openOnly.checked && tr.dataset.closed === 'true');
       tr.hidden = !!hide;
       if (!hide) shown++;
@@ -153,6 +185,7 @@ const field = 'rounded-sm border border-line bg-canvas px-3 py-2 font-mono text-
     $('count')!.textContent = shown === rows.length ? `${rows.length} notices` : `${shown} of ${rows.length} notices`;
     $('empty')!.hidden = shown > 0 || rows.length === 0;
     $('board')!.hidden = shown === 0 && rows.length > 0;
+    $('clear')!.hidden = !openOnly.checked && Object.values(filters).every((el) => !el.value);
 
     const p = new URLSearchParams();
     for (const [k, el] of Object.entries(filters)) if (el.value) p.set(k, el.value);
@@ -177,11 +210,13 @@ const field = 'rounded-sm border border-line bg-canvas px-3 py-2 font-mono text-
       render();
     }),
   );
-  for (const el of [...Object.values(filters), openOnly]) el.addEventListener('input', render);
-  $('reset')!.addEventListener('click', () => {
-    for (const el of Object.values(filters)) el.value = '';
-    openOnly.checked = false;
+  form.addEventListener('input', render);
+  // form.reset() restores every control's HTML default (setting a radio group's value to '' doesn't)
+  const reset = () => {
+    form.reset();
     render();
-  });
+  };
+  $('reset')!.addEventListener('click', reset);
+  $('clear')!.addEventListener('click', reset);
   render();
 </script>
