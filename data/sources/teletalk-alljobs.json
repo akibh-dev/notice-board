@@ -1,8 +1,38 @@
 {
   "schemaVersion": 1,
   "sourceId": "teletalk-alljobs",
-  "fetchedAt": "2026-12-08T06:18:16.702Z",
+  "fetchedAt": "2026-12-08T09:39:54.259Z",
   "notices": [
+    {
+      "title": "Office of the Range Deputy Inspector General (DIG) , Chattogram(DIGCTG)",
+      "organization": "Office of the Range Deputy Inspector General (DIG) , Chattogram(DIGCTG)",
+      "url": "https://digctg.teletalk.com.bd/",
+      "publishedAt": "2026-12-09",
+      "deadline": "2027-01-08",
+      "vacancies": 4,
+      "positions": 1,
+      "jobTitles": [
+        "Office Assistant Cum Computer Typist"
+      ],
+      "category": "job"
+    },
+    {
+      "title": "Narail Distric (DCNARAIL)",
+      "organization": "Narail Distric (DCNARAIL)",
+      "url": "https://dcnarail.teletalk.com.bd/",
+      "publishedAt": "2026-12-09",
+      "deadline": "2027-01-08",
+      "vacancies": 35,
+      "positions": 5,
+      "jobTitles": [
+        "Office Support Staff",
+        "Mutation-Cum-Certificate Assistant",
+        "Credit Checking-Cum-Sayrat Assistant",
+        "Office Assistant-Cum-Computer Typist",
+        "Nazir-Cum-Cashier"
+      ],
+      "category": "job"
+    },
     {
       "title": "Office of the Commandant (Additional DIG) RRF,RANGPUR(RRFRANG)",
       "organization": "Office of the Commandant (Additional DIG) RRF,RANGPUR(RRFRANG)",
