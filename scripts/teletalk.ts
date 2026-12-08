@@ -83,6 +83,7 @@ function groupByOrganization(jobs: TeletalkJob[]): Omit<Notice, 'id' | 'sourceId
     deadline: earliest(list, 'deadline_date'),
     vacancies: list.reduce((n, j) => n + (Number(j.vacancy) || 0), 0) || undefined,
     positions: list.length,
+    jobTitles: [...new Set(list.map((j) => j.job_title.trim()).filter(Boolean))],
     category: 'job' as const,
   }));
 }

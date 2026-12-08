@@ -1,5 +1,8 @@
 export type Category = 'job' | 'admit-card' | 'result' | 'exam' | 'other';
 
+/** Discipline a notice recruits for, derived from its title and job titles. */
+export type Field = 'cse' | 'eee' | 'civil' | 'mechanical' | 'general';
+
 export interface Notice {
   /** Stable id: `${sourceId}:${hash(url|title)}` */
   id: string;
@@ -17,6 +20,8 @@ export interface Notice {
   vacancies?: number;
   /** Distinct job positions in the notice (when the source lists per-position) */
   positions?: number;
+  /** Distinct position titles in the notice (when the source lists per-position) */
+  jobTitles?: string[];
   category: Category;
 }
 
