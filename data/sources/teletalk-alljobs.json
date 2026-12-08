@@ -1,8 +1,28 @@
 {
   "schemaVersion": 1,
   "sourceId": "teletalk-alljobs",
-  "fetchedAt": "2026-12-03T14:08:25.852Z",
+  "fetchedAt": "2026-12-08T06:03:46.724Z",
   "notices": [
+    {
+      "title": "Anti-Corruption Commission(ACC)",
+      "organization": "Anti-Corruption Commission(ACC)",
+      "url": "https://acc.teletalk.com.bd/acc_2026/",
+      "publishedAt": "2026-12-09",
+      "deadline": "2026-12-31",
+      "vacancies": 159,
+      "positions": 6,
+      "category": "job"
+    },
+    {
+      "title": "DC Office Rajshahi (DCRAJSHAHI)",
+      "organization": "DC Office Rajshahi (DCRAJSHAHI)",
+      "url": "https://dcrajshahi.teletalk.com.bd/",
+      "publishedAt": "2026-12-08",
+      "deadline": "2026-12-31",
+      "vacancies": 9,
+      "positions": 3,
+      "category": "job"
+    },
     {
       "title": "Feni Distric (DCFENI)",
       "organization": "Feni Distric (DCFENI)",
@@ -324,16 +344,6 @@
       "category": "job"
     },
     {
-      "title": "National Academy for Computer Training and Research(NACTARS)",
-      "organization": "National Academy for Computer Training and Research(NACTARS)",
-      "url": "https://nactar.teletalk.com.bd/",
-      "publishedAt": "2026-11-17",
-      "deadline": "2026-12-07",
-      "vacancies": 9,
-      "positions": 7,
-      "category": "job"
-    },
-    {
       "title": "Trading Corporation of Bangladesh (TCB)",
       "organization": "Trading Corporation of Bangladesh (TCB)",
       "url": "https://tcb.teletalk.com.bd/tcb_2026/",
@@ -344,26 +354,6 @@
       "category": "job"
     },
     {
-      "title": "National Academy for Computer Training and Research (NACTAR)",
-      "organization": "National Academy for Computer Training and Research (NACTAR)",
-      "url": "https://nactar.teletalk.com.bd/",
-      "publishedAt": "2026-11-15",
-      "deadline": "2026-12-06",
-      "vacancies": 14,
-      "positions": 8,
-      "category": "job"
-    },
-    {
-      "title": "Taxes Zone-Dinajpur(TAXDIN)",
-      "organization": "Taxes Zone-Dinajpur(TAXDIN)",
-      "url": "https://taxdin.teletalk.com.bd/",
-      "publishedAt": "2026-11-15",
-      "deadline": "2026-12-06",
-      "vacancies": 27,
-      "positions": 6,
-      "category": "job"
-    },
-    {
       "title": "Department of Agricultural Marketing (DAM)",
       "organization": "Department of Agricultural Marketing (DAM)",
       "url": "https://dam.teletalk.com.bd/",
@@ -371,16 +361,6 @@
       "deadline": "2026-12-10",
       "vacancies": 97,
       "positions": 8,
-      "category": "job"
-    },
-    {
-      "title": "Taxes Zone-18, Dhaka(TAX18)",
-      "organization": "Taxes Zone-18, Dhaka(TAX18)",
-      "url": "https://tax18.teletalk.com.bd/tax18_2026/",
-      "publishedAt": "2026-11-15",
-      "deadline": "2026-12-05",
-      "vacancies": 65,
-      "positions": 7,
       "category": "job"
     },
     {
@@ -404,16 +384,6 @@
       "category": "job"
     },
     {
-      "title": "Magura District (DCMAGURA)",
-      "organization": "Magura District (DCMAGURA)",
-      "url": "https://dcmagura.teletalk.com.bd/",
-      "publishedAt": "2026-11-09",
-      "deadline": "2026-12-07",
-      "vacancies": 13,
-      "positions": 7,
-      "category": "job"
-    },
-    {
       "title": "Bangladesh Fisheries Research Institute( FRI)",
       "organization": "Bangladesh Fisheries Research Institute( FRI)",
       "url": "https://fri.teletalk.com.bd/",
@@ -421,16 +391,6 @@
       "deadline": "2026-12-10",
       "vacancies": 81,
       "positions": 11,
-      "category": "job"
-    },
-    {
-      "title": "Office of the Deputy Commissioner,Bagerhat(DCBAGERHAT)",
-      "organization": "Office of the Deputy Commissioner,Bagerhat(DCBAGERHAT)",
-      "url": "https://dcbagerhat.teletalk.com.bd/dcbagerhat202609/",
-      "publishedAt": "2026-11-05",
-      "deadline": "2026-12-04",
-      "vacancies": 39,
-      "positions": 8,
       "category": "job"
     },
     {

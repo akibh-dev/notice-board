@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceId": "bb-erecruitment",
-  "fetchedAt": "2026-12-03T14:08:24.844Z",
+  "fetchedAt": "2026-12-08T06:03:46.051Z",
   "notices": [
     {
       "title": "Content-wise marks distribution for Preliminary and Written Test of Assistant Director (ICT), Bangladesh Bank.",
@@ -58,6 +58,13 @@
       "publishedAt": "2026-11-09",
       "deadline": "2026-12-09",
       "category": "result"
+    },
+    {
+      "title": "Schedule of Viva Voce for the Post of Senior Officer (ANE/ANSE) of 02 Banks.",
+      "url": "https://erecruitment.bb.org.bd/career/20261206_bscs_381_1796544469.pdf",
+      "publishedAt": "2026-12-06",
+      "deadline": "2026-12-15",
+      "category": "exam"
     },
     {
       "title": "List of primarily selected candidates for the post of Officer (G) (Grade-10, Job ID: 25102) of combined 11Bank/FI.",
