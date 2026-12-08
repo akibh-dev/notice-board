@@ -13,15 +13,15 @@ test('titleField', () => {
   expect(titleField('Assistant Programmer')).toBe('cse');
   expect(titleField('Maintenance Engineer (Grade-6)')).toBe('cse');
   expect(titleField('Head of IT')).toBe('cse');
-  expect(titleField('Make it count')).toBe('general');
+  expect(titleField('Make it count')).toBe('others');
   expect(titleField('Sub-Assistant Engineer (Electrical)')).toBe('eee');
   expect(titleField('Assistant Engineer (Civil)')).toBe('civil');
-  expect(titleField('Civil Surgeon Office Rajshahi')).toBe('general');
+  expect(titleField('Civil Surgeon Office Rajshahi')).toBe('others');
   expect(titleField('Assistant Director (Eng-Mechanical)')).toBe('mechanical');
-  expect(titleField('Office Assistant cum Computer Typist')).toBe('general');
+  expect(titleField('Office Assistant cum Computer Typist')).toBe('others');
 });
 
 test('noticeFields prefers job titles over the notice title', () => {
-  expect(noticeFields({ title: 'Civil Surgeon Office', jobTitles: ['Assistant Programmer', 'Driver', 'Driver'] })).toEqual(['cse', 'general']);
+  expect(noticeFields({ title: 'Civil Surgeon Office', jobTitles: ['Assistant Programmer', 'Driver', 'Driver'] })).toEqual(['cse', 'others']);
   expect(noticeFields({ title: 'Viva for Assistant Engineer (Civil)' })).toEqual(['civil']);
 });

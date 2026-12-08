@@ -105,7 +105,7 @@ const field = 'rounded-sm border border-line bg-canvas px-3 py-2 font-mono text-
             <td class="col-title">
               <span class="t">{n.title}</span>
               <span class="org">
-                {[n.positions !== undefined ? `${n.positions} job${n.positions === 1 ? '' : 's'}` : null, n.vacancies !== undefined ? `${n.vacancies.toLocaleString('en')} post${n.vacancies === 1 ? '' : 's'}` : null, n.category !== 'job' ? categoryLabels[n.category] : null, ...fieldsOf.get(n.id)!.filter((f) => f !== 'general').map((f) => fieldLabels[f])].filter(Boolean).join(' · ')}
+                {[n.positions !== undefined ? `${n.positions} job${n.positions === 1 ? '' : 's'}` : null, n.vacancies !== undefined ? `${n.vacancies.toLocaleString('en')} post${n.vacancies === 1 ? '' : 's'}` : null, n.category !== 'job' ? categoryLabels[n.category] : null, ...fieldsOf.get(n.id)!.filter((f) => f !== 'others').map((f) => fieldLabels[f])].filter(Boolean).join(' · ')}
               </span>
             </td>
             <td class="col-date" data-label="Posted">{n.publishedAt ? formatDate(n.publishedAt) : '—'}</td>

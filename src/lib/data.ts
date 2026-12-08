@@ -21,19 +21,19 @@ export const fieldLabels: Record<Field, string> = {
   eee: 'EEE',
   civil: 'Civil',
   mechanical: 'Mechanical',
-  general: 'General',
+  others: 'Others',
 };
 
-// First match wins per title; a title matching none is General.
+// First match wins per title; a title matching none is Others.
 // "IT" is checked case-sensitively (/\bIT\b/) so the English word "it" doesn't count.
-const fieldRules: [Exclude<Field, 'general'>, (t: string) => boolean][] = [
+const fieldRules: [Exclude<Field, 'others'>, (t: string) => boolean][] = [
   ['cse', (t) => /\bIT\b/.test(t) || /\b(ict|cse|software|programm(er|ing)|computer (science|engineer|technician)|systems? (analyst|administrator|engineer)|network|database|web|information technology|maintenance engineer|hardware)\b/i.test(t)],
   ['eee', (t) => /\b(eee|electrical|electronics?|power|telecom\w*|telephone engineer|electrician)\b/i.test(t)],
   ['civil', (t) => /\b(civil(?! surgeon)|drafts?man|surveyor|tracer|architect\w*)\b/i.test(t)],
   ['mechanical', (t) => /\b(mechanical|automobile|marine engineer)\b/i.test(t)],
 ];
 
-export const titleField = (title: string): Field => fieldRules.find(([, match]) => match(title))?.[0] ?? 'general';
+export const titleField = (title: string): Field => fieldRules.find(([, match]) => match(title))?.[0] ?? 'others';
 
 /** Every field a notice recruits for: its job titles when the source lists them, else its title. */
 export function noticeFields(n: Pick<Notice, 'title' | 'jobTitles'>): Field[] {

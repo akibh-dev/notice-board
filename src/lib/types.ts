@@ -1,7 +1,7 @@
 export type Category = 'job' | 'admit-card' | 'result' | 'exam' | 'other';
 
 /** Discipline a notice recruits for, derived from its title and job titles. */
-export type Field = 'cse' | 'eee' | 'civil' | 'mechanical' | 'general';
+export type Field = 'cse' | 'eee' | 'civil' | 'mechanical' | 'others';
 
 export interface Notice {
   /** Stable id: `${sourceId}:${hash(url|title)}` */
