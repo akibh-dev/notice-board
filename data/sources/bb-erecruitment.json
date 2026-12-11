@@ -1,8 +1,16 @@
 {
   "schemaVersion": 1,
   "sourceId": "bb-erecruitment",
-  "fetchedAt": "2026-12-03T14:08:24.844Z",
+  "fetchedAt": "2026-12-11T14:19:23.965Z",
   "notices": [
+    {
+      "title": "Circular regarding Center List and Seat Plan for Preliminary Test of Assistant Director(ICT) of Bangladesh Bank (JOB ID-328)",
+      "organization": "Bangladesh Bank",
+      "url": "https://erecruitment.bb.org.bd/career/20261208_bb_96_1796717935.pdf",
+      "publishedAt": "2026-12-08",
+      "deadline": "2026-12-11",
+      "category": "exam"
+    },
     {
       "title": "Content-wise marks distribution for Preliminary and Written Test of Assistant Director (ICT), Bangladesh Bank.",
       "organization": "Bangladesh Bank",
@@ -52,12 +60,25 @@
       "category": "exam"
     },
     {
-      "title": "Primarily selected candidates (2nd Phase) for the post of Officer (General) in SPCBL (Circular No :45/2024). (Job Id -285)",
-      "organization": "Bangladesh Bank",
-      "url": "https://erecruitment.bb.org.bd/career/20261109_bb_419_1794210128.pdf",
-      "publishedAt": "2026-11-09",
-      "deadline": "2026-12-09",
-      "category": "result"
+      "title": "Schedule of MCQ Test and Exam Content with Mark Distribution for the Post of Officer (General) (Grade-10) (Job ID: 26102) of 07 Banks & 2 FIs",
+      "url": "https://erecruitment.bb.org.bd/career/20261210_bscs_384_1796880349.pdf",
+      "publishedAt": "2026-12-10",
+      "deadline": "2027-01-31",
+      "category": "exam"
+    },
+    {
+      "title": "Regarding Candidates Adopting Unfair Means in the Written Examination for the Post of Senior Officer (General) (Grade-9) (Job ID: 26101) of 09 Banks and 2 FIs",
+      "url": "https://erecruitment.bb.org.bd/career/20261208_bscs_1_1796728806.pdf",
+      "publishedAt": "2026-12-08",
+      "deadline": "2027-12-07",
+      "category": "exam"
+    },
+    {
+      "title": "Schedule of Viva Voce for the Post of Senior Officer (ANE/ANSE) of 02 Banks.",
+      "url": "https://erecruitment.bb.org.bd/career/20261206_bscs_381_1796544469.pdf",
+      "publishedAt": "2026-12-06",
+      "deadline": "2026-12-15",
+      "category": "exam"
     },
     {
       "title": "List of primarily selected candidates for the post of Officer (G) (Grade-10, Job ID: 25102) of combined 11Bank/FI.",
