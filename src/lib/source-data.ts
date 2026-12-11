@@ -39,6 +39,7 @@ export function validateSourceData(value: unknown, sourceId: string): SavedSourc
     if (typeof n.title !== 'string' || !n.title.trim() ||
         !['http:', 'https:'].includes(url.protocol) || !categories.has(String(n.category)) ||
         (n.organization !== undefined && typeof n.organization !== 'string') ||
+        (n.jobTitles !== undefined && (!Array.isArray(n.jobTitles) || n.jobTitles.some((t) => typeof t !== 'string'))) ||
         (n.publishedAt !== undefined && !validDay(n.publishedAt)) ||
         (n.deadline !== undefined && !validDay(n.deadline)) ||
         ['positions', 'vacancies'].some((field) => n[field] !== undefined &&

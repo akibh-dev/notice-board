@@ -131,6 +131,15 @@
       "deadline": "2027-01-17",
       "vacancies": 22,
       "positions": 7,
+      "jobTitles": [
+        "Security Guard",
+        "Office Support Staff",
+        "Certificate Assistant",
+        "Certificate Peshkar",
+        "Credit Checking-cum Sairat Assistant",
+        "Nazir Cum-Cashier",
+        "Office Assistant Cum Computer Typist"
+      ],
       "category": "job"
     },
     {
@@ -141,6 +150,10 @@
       "deadline": "2026-12-28",
       "vacancies": 2,
       "positions": 2,
+      "jobTitles": [
+        "Office Assistant Cum Computer Typist",
+        "Computer Operator"
+      ],
       "category": "job"
     },
     {
@@ -151,6 +164,25 @@
       "deadline": "2026-12-23",
       "vacancies": 746,
       "positions": 17,
+      "jobTitles": [
+        "Office Support Staff",
+        "Darkroom Assistant",
+        "Dispatch Rider",
+        "Field Staff",
+        "Driver",
+        "Office Assistant-cum-Computer Typist",
+        "Wireless Operator",
+        "Steno-Typist-cum-Computer Operator",
+        "Photographer",
+        "Computer Technician",
+        "Accountant-cum-Cashier",
+        "Stenographer-cum-Computer Operator",
+        "Computer Operator",
+        "Field Officer",
+        "Assistant Programmer",
+        "Telephone Engineer",
+        "Assistant Director"
+      ],
       "category": "job"
     },
     {
@@ -161,6 +193,15 @@
       "deadline": "2026-12-17",
       "vacancies": 66,
       "positions": 7,
+      "jobTitles": [
+        "Security Guard",
+        "Office Support Staff",
+        "Mutation-cum-Certificate Assistant",
+        "Credit Checking-cum-Sairat Assistant",
+        "Certificate Assistant",
+        "Office Assistant-cum-Computer Typist",
+        "Nazir-cum-Cashier"
+      ],
       "category": "job"
     },
     {
@@ -171,6 +212,15 @@
       "deadline": "2026-12-23",
       "vacancies": 63,
       "positions": 7,
+      "jobTitles": [
+        "Office Support Staff",
+        "Office Assistant Cum Computer Typist",
+        "Stenotypist Cum Computer Operator",
+        "Upper Division Assistant",
+        "Head Assistant",
+        "Personal Assistant",
+        "Computer Operator"
+      ],
       "category": "job"
     },
     {
@@ -181,6 +231,14 @@
       "deadline": "2026-12-22",
       "vacancies": 36,
       "positions": 6,
+      "jobTitles": [
+        "Office Support Staff",
+        "Office Assistant Cum-Computer Typist",
+        "Steno Typist Cum-Computer Operator",
+        "Upper Division Assistant",
+        "Head Assistant",
+        "Computer Operator"
+      ],
       "category": "job"
     },
     {
@@ -191,6 +249,16 @@
       "deadline": "2026-12-15",
       "vacancies": 74,
       "positions": 8,
+      "jobTitles": [
+        "Tracer",
+        "Credit Checking Cum Sairat Assistant",
+        "Certificate Assistant",
+        "Certificate Peshkar",
+        "Mutation Cum Certificate Assistant",
+        "Nazir Cum Cashier",
+        "Draftman",
+        "Office Sohayok"
+      ],
       "category": "job"
     },
     {
@@ -201,6 +269,21 @@
       "deadline": "2026-12-20",
       "vacancies": 16,
       "positions": 13,
+      "jobTitles": [
+        "Gate Man",
+        "Classroom Attendant",
+        "Office Assistant",
+        "Watchman-cum-Cook",
+        "Skilled Maintenance Worker",
+        "Security Guard",
+        "Driver",
+        "Telephone Operator",
+        "Assistant Storekeeper",
+        "Documentation Assistant",
+        "Researcher Investigator",
+        "Programmer Assistant",
+        "Artist"
+      ],
       "category": "job"
     },
     {
@@ -211,6 +294,15 @@
       "deadline": "2026-12-21",
       "vacancies": 21,
       "positions": 7,
+      "jobTitles": [
+        "Office Support Staff",
+        "Driver",
+        "Office Assistant Cum-Computer Typist",
+        "Steno Typist Cum-Computer Operator",
+        "Upper Division Assistant",
+        "Personal Assistant",
+        "Stenographer Cum-Computer Operator"
+      ],
       "category": "job"
     },
     {
@@ -221,6 +313,38 @@
       "deadline": "2026-12-24",
       "vacancies": 66,
       "positions": 62,
+      "jobTitles": [
+        "Primary School: Assistant Teacher (English)",
+        "Secondary School: Assistant Teacher  Science (Physics)",
+        "Primary School: Assistant Teacher (Arts and Crafts)",
+        "Office Assistant-cum-Computer Operator",
+        "Primary School: Assistant Teacher (Science)",
+        "Primary School: Assistant Teacher (Mathematics)",
+        "Cashier",
+        "Secondary School: Assistant Teacher (ICT)",
+        "Secondary School: Assistant Teacher (Bangla)",
+        "Principal (Secondary School)",
+        "Secondary School: Assistant Teacher Science (Physics)",
+        "Secondary School: Assistant Teacher (Mathematics)",
+        "Secondary School: Assistant Teacher (English)",
+        "Primary School: Assistant Teacher (General)",
+        "Secondary School: Assistant Teacher (Business Studies)",
+        "Secondary School: Assistant Teacher  Science (Biology)",
+        "Secondary School: Assistant Teacher(Physical Exercise/Physical Studies)",
+        "Principal (College)",
+        "Assistant Librarian",
+        "Primary School: Assistant Teacher (Bangla)",
+        "Secondary School: Assistant Teacher (Bengali)",
+        "College: Demonstrator (Chemistry)",
+        "Primary School: Assistant Teacher (Physical Education/Physical Training)",
+        "Secondary School: Assistant Teacher Science (Chemistry)",
+        "Secondary School: Assistant Teacher (Islamic Studies)",
+        "Primary School: Assistant Teacher (Islamic Studies)",
+        "Secondary School: Assistant Teacher (Hindu Religious Studies)",
+        "Secondary School: Assistant Teacher (Social Science)",
+        "Secondary School  Assistant Teacher Science (Biology)",
+        "Principal (Lower Secondary School)"
+      ],
       "category": "job"
     },
     {
@@ -231,6 +355,13 @@
       "deadline": "2026-12-20",
       "vacancies": 10,
       "positions": 5,
+      "jobTitles": [
+        "Office Support Staff",
+        "Office Assistant-cum-Computer Typist",
+        "Driver",
+        "Steno-Typist-cum-Computer Operator",
+        "Upper Division Assistant"
+      ],
       "category": "job"
     },
     {
@@ -241,6 +372,15 @@
       "deadline": "2026-12-20",
       "vacancies": 33,
       "positions": 7,
+      "jobTitles": [
+        "Office Support Staff",
+        "Data Entry/Control Operator",
+        "Office Assistant-cum-Computer Typist (Reserved for Accounts Section)",
+        "Office Assistant-cum-Computer Typist",
+        "Cashier",
+        "Computer Operator",
+        "Steno-Typist-cum-Computer Operator"
+      ],
       "category": "job"
     },
     {
@@ -251,16 +391,91 @@
       "deadline": "2026-12-20",
       "vacancies": 11,
       "positions": 2,
+      "jobTitles": [
+        "Office Support Staff",
+        "Head Assistant"
+      ],
       "category": "job"
     },
     {
       "title": "Office of the Postmaster General, Central Circle(PMGCC)",
       "organization": "Office of the Postmaster General, Central Circle(PMGCC)",
       "url": "https://pmgcc.teletalk.com.bd/",
-      "publishedAt": "2001-01-30",
+      "publishedAt": "2026-11-30",
       "deadline": "2026-12-30",
       "vacancies": 490,
       "positions": 69,
+      "jobTitles": [
+        "Security Guard (Jamalpur HO)",
+        "Security Guard (Tangail HO)",
+        "Security Guard (Mymensingh HO)",
+        "Security Guard (RMS V-Dvn)",
+        "Security Guard (Kishoreganj Dvn)",
+        "Security Guard (Tangail Dvn)",
+        "Security Guard (Mymensingh Dvn)",
+        "Security Guard (Dhaka Dvn)",
+        "Runner (Mymensingh HO)",
+        "Runner (Jamalpur Dvn)",
+        "Runner (Tangail Dvn)",
+        "Runner (Mymensingh Dvn)",
+        "Runner (Dhaka Dvn)",
+        "Cleaner (Sweeper) (Jamalpur HO)",
+        "Cleaner (Sweeper) (RMS V-Dvn)",
+        "Cleaner (Sweeper) (Tangail Dvn)",
+        "Cleaner (Sweeper) (Mymensingh Dvn)",
+        "Cleaner (Sweeper) (Dhaka Dvn)",
+        "Baburchi/Attendant",
+        "Office Sohayak(MLSS) (Jamalpur HO)",
+        "Office Sohayak(MLSS) (RMS V Dvn)",
+        "Office Sohayak(MLSS) (Kishoreganj Dvn)",
+        "Office Sohayak(MLSS) (Jamalpur Dvn)",
+        "Office Sohayak(MLSS) (Dhaka Dvn)",
+        "Office Sohayak(MLSS) (Circle Office)",
+        "Packer-cum-Mail Carrier (Kishoreganj HO)",
+        "Packer-cum-Mail Carrier (Jamalpur Dvn)",
+        "Packer-cum-Mail Carrier (Mymensingh Dvn)",
+        "Packer-cum-Mail Carrier (Dhaka Dvn)",
+        "Mail Carrier (Mymensingh Dvn)",
+        "Mail Carrier (RMS V Dvn)",
+        "Packer (Jamalpur HO)",
+        "Packer (Mymensingh HO)",
+        "Packer (Jamalpur Dvn)",
+        "Packer (Tangail Dvn)",
+        "Packer (Mymensingh Dvn)",
+        "Packer (Dhaka Dvn)",
+        "Packer (Circle Office)",
+        "Stamp Vendor (RMS V Dvn)",
+        "Stamp Vendor (Mymensingh Dvn)",
+        "Stamp Vendor (Dhaka Dvn)",
+        "Mail Guard (RMS-V Dvn)",
+        "Postman (Jamalpur Dvn)",
+        "Postman (Tangail Dvn)",
+        "Postman (Mymensingh Dvn)",
+        "Postman (Dhaka Dvn)",
+        "Office Assistant-cum-Computer Mudrakkharik (Kishoreganj HO)",
+        "Office Assistant-cum-Computer Mudrakkharik (Kishoreganj Dvn)",
+        "Office Assistant-cum-Computer Mudrakkharik (Circle Office)",
+        "Computer Mudrakkharik (Typist) (Jamalpur Dvn)",
+        "Computer Mudrakkharik (Typist) (Tangail Dvn)",
+        "Computer Mudrakkharik (Typist) (Mymensingh Dvn)",
+        "Driver (Heavy) (Jamalpur Dvn)",
+        "Driver (Heavy) (Dhaka Dvn)",
+        "Mail Operator (RMS-V Dvn)",
+        "Postal Operator (Kishoreganj HO)",
+        "Postal Operator (Jamalpur HO)",
+        "Postal Operator (Tangail HO)",
+        "Postal Operator (Mymensingh HO)",
+        "Postal Operator (Kishoreganj Dvn)",
+        "Postal Operator (Jamalpur Dvn)",
+        "Postal Operator (Tangail Dvn)",
+        "Postal Operator (Mymensingh Dvn)",
+        "Postal Operator (Dhaka Dvn)",
+        "Cashier (Circle Office)",
+        "Upper Division Assistant (Circle Office)",
+        "Satmudrakkharik-cum-Computer Operator (Stenotypist) (Tangail Dvn)",
+        "Satmudrakkharik-cum-Computer Operator (Stenotypist) (Mymensingh Dvn)",
+        "Satmudrakkharik-cum-Computer Operator (Stenotypist) (Circle Office)"
+      ],
       "category": "job"
     },
     {
@@ -271,6 +486,14 @@
       "deadline": "2026-12-21",
       "vacancies": 59,
       "positions": 6,
+      "jobTitles": [
+        "Office Support Staff",
+        "Office Assistant Cum-Computer Typist",
+        "Steno-Typist Cum-Computer Operator",
+        "Upper Division Assistant",
+        "Head Assistant",
+        "Personal Assistant"
+      ],
       "category": "job"
     },
     {
@@ -281,6 +504,16 @@
       "deadline": "2026-12-25",
       "vacancies": 178,
       "positions": 8,
+      "jobTitles": [
+        "Office Support Staff",
+        "Health Assistant",
+        "Store Keeper",
+        "Ward Master",
+        "Entomological Technician",
+        "Cold Chain Technician",
+        "Office Assistant-cum-Computer Typist",
+        "Statistician"
+      ],
       "category": "job"
     },
     {
@@ -291,6 +524,12 @@
       "deadline": "2026-12-24",
       "vacancies": 33,
       "positions": 4,
+      "jobTitles": [
+        "Linegang Lascar",
+        "2nd Class Master",
+        "1st Class Master",
+        "Deputy Marine Superintendent"
+      ],
       "category": "job"
     },
     {
@@ -301,6 +540,14 @@
       "deadline": "2026-12-15",
       "vacancies": 43,
       "positions": 6,
+      "jobTitles": [
+        "Cleaner",
+        "Bearer",
+        "Security Guard",
+        "Office Support Staff",
+        "Accounts Assistant",
+        "Office Assistant-Cum-Computer Typist"
+      ],
       "category": "job"
     },
     {
@@ -311,6 +558,12 @@
       "deadline": "2026-12-24",
       "vacancies": 11,
       "positions": 4,
+      "jobTitles": [
+        "Cleaner",
+        "Security Guard",
+        "Office Assistant",
+        "Office Assistant-cum-Computer Typist"
+      ],
       "category": "job"
     },
     {
@@ -321,6 +574,9 @@
       "deadline": "2026-12-21",
       "vacancies": 6,
       "positions": 1,
+      "jobTitles": [
+        "Office Shohayok"
+      ],
       "category": "job"
     },
     {
@@ -331,6 +587,11 @@
       "deadline": "2026-12-24",
       "vacancies": 332,
       "positions": 3,
+      "jobTitles": [
+        "Office Sohayok",
+        "Security Guard",
+        "Security Officer"
+      ],
       "category": "job"
     },
     {
@@ -341,6 +602,9 @@
       "deadline": "2026-12-15",
       "vacancies": 6,
       "positions": 1,
+      "jobTitles": [
+        "Registration Assistant (Birth-Death Registration)"
+      ],
       "category": "job"
     },
     {
@@ -351,6 +615,15 @@
       "deadline": "2026-12-21",
       "vacancies": 54,
       "positions": 7,
+      "jobTitles": [
+        "Office Support Staff",
+        "Driver",
+        "Office Assistant-Cum-Computer Typist",
+        "Steno Typist-Cum-Computer Operator",
+        "Upper Division Assistant",
+        "Head Assistant",
+        "Personal Assistant"
+      ],
       "category": "job"
     },
     {
@@ -361,6 +634,15 @@
       "deadline": "2026-12-14",
       "vacancies": 42,
       "positions": 7,
+      "jobTitles": [
+        "Office Support Staff",
+        "Driver",
+        "Office Assistant-Cum-Computer Typist",
+        "Stenotypist-Cum-Computer Operator",
+        "Upper Division Assistant",
+        "Head Assistant",
+        "Computer Operator"
+      ],
       "category": "job"
     },
     {
@@ -371,6 +653,14 @@
       "deadline": "2026-12-13",
       "vacancies": 49,
       "positions": 6,
+      "jobTitles": [
+        "Office Assistant-Cum-Computer Typist",
+        "Office Support Staff",
+        "Stenotypist-Cum-Computer Operator",
+        "Upper Division Assistant",
+        "Head Assistant",
+        "Computer Operator"
+      ],
       "category": "job"
     },
     {
@@ -381,6 +671,22 @@
       "deadline": "2026-12-19",
       "vacancies": 19,
       "positions": 14,
+      "jobTitles": [
+        "Office Assistant-cum-Computer Typist",
+        "Sub-Assistant Engineer (General Workshop)",
+        "Sub-Assistant Engineer (Planning and Development)",
+        "Junior Officer (Administration)",
+        "Assistant Programmer (IT)",
+        "Assistant Manager (Distribution and Marketing)",
+        "Assistant Manager (Administration)",
+        "Assistant Manager (Accounts)",
+        "Assistant Manager (Finance)",
+        "Assistant Manager (Commercial & Operations)",
+        "Programmer (IT)",
+        "Deputy Manager (Accounts)",
+        "Deputy Manager (Planning and Development)",
+        "Deputy Manager (General Workshop)"
+      ],
       "category": "job"
     },
     {
@@ -391,6 +697,9 @@
       "deadline": "2026-12-17",
       "vacancies": 4,
       "positions": 1,
+      "jobTitles": [
+        "Secretary"
+      ],
       "category": "job"
     },
     {
@@ -401,6 +710,10 @@
       "deadline": "2026-12-17",
       "vacancies": 8,
       "positions": 2,
+      "jobTitles": [
+        "Gardener",
+        "Office Assistant-cum-Computer Typist"
+      ],
       "category": "job"
     },
     {
@@ -421,6 +734,9 @@
       "deadline": "2026-12-14",
       "vacancies": 1,
       "positions": 1,
+      "jobTitles": [
+        "Steno Typist Cum Computer Operator"
+      ],
       "category": "job"
     }
   ]
